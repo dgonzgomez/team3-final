@@ -1,0 +1,40 @@
+word,category_id,sentiment
+movie,3,None
+film,3,None
+documentary,3,None
+hacking,2,None
+chef,5,None
+competition,3,None
+intuitive,None,Positive
+elegant,None,Positive
+phenomenal,None,Positive
+incredible,None,Positive
+amazing,None,Positive
+obnoxious,None,Negative
+illogical,None,Negative
+unhealthy,None,Negative
+disappointed,None,Negative
+harmonious,None,Positive
+peaceful,None,Positive
+perfect,None,Positive
+Spoiled ,None,Negative
+Disaster,None,Negative
+Expired,None,Negative
+Starving,None ,Negative
+Chocolate,5,None
+Samosa,5,None
+Food stand,5,None
+Poisoning,4,None
+Tiger,5,None
+Fennec Fox,5,None
+playground ,5,none
+slide,5,None
+Olive Garden,5,None
+Urgent Care,4,None
+Polar Bear,5,None
+Wolf,5,None
+wilderness,5,None
+politics,1,None
+city hall ,1,None
+computer,2,None
+City,1,None
