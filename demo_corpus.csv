@@ -1,0 +1,61 @@
+doc_id,text,category_1,category_2,sentiment
+1,"The mayor gave an excellent speech on the new budget, and the public response to the tax reform was positive.",1,none,Positive
+2,"Voters were happy with the election, and the media coverage of every candidate and campaign debate was great.",1,none,Positive
+3,The government faces a serious crisis as inflation rises and the senate debate over tax policy stalls.,1,none,Negative
+4,"Media coverage of the protest was poor, and the official news report on the government policy was disappointing.",1,none,Negative
+5,The president will give an interview on immigration policy and the economy at a public news conference.,1,none,Neutral
+6,"Congress released a report on the national budget, and the senate will hold a public debate on the new law.",1,none,Neutral
+7,Our python model reached excellent accuracy on the testing data after training the algorithm on a larger corpus.,2,none,Positive
+8,"The new database query software is fast and helpful, making data analysis and visualization much easier.",2,none,Positive
+9,"A bug in the software code crashed the program, and the slow network made the system frustrating to use.",2,none,Negative
+10,The regression model gave poor predictions because the training data had too many missing variables.,2,none,Negative
+11,The algorithm stores each token as a vector in a matrix before the clustering model runs on the data.,2,none,Neutral
+12,"Engineers moved the database to cloud storage and upgraded the hardware, processor, and memory of the system.",2,none,Neutral
+13,"The singer released a great album with a beautiful melody, and the concert audience loved every song and the lyrics.",3,none,Positive
+14,"This fantasy novel has an exciting plot, a strong main character, and a story the author tells beautifully.",3,none,Positive
+15,"The television series had weak dialogue, a disappointing final episode, and a script that confused the audience.",3,none,Negative
+16,"Critics gave the drama a bad review, saying the plot was slow and the actor gave a weak performance.",3,none,Negative
+17,The author will read a chapter from her new novel and a poem during the studio broadcast on Friday.,3,none,Neutral
+18,The director announced that the comedy series will start streaming next month with the same actress and actor.,3,none,Neutral
+19,"Regular yoga and running improved my sleep, and the workout routine gives me great energy for exercise every day.",4,none,Positive
+20,"The doctor said my injury recovery is excellent thanks to physical therapy, healthy nutrition, and daily exercise.",4,none,Positive
+21,Poor posture and mental stress caused a serious back injury that needed long treatment at the clinic.,4,none,Negative
+22,"Skipping hydration during a cardio workout led to bad symptoms, muscle pain, and a difficult week of recovery.",4,none,Negative
+23,"The clinic offers strength training, yoga, flexibility classes, and breathing exercise sessions for every fitness level.",4,none,Neutral
+24,"Most fitness programs mix cardio, muscle strength, and balance exercise in a weekly workout with rest days for sleep.",4,none,Neutral
+25,"The soup recipe was simple, and the whole family enjoyed a pleasant dinner together in the kitchen at home.",5,none,Positive
+26,"Our dog is happy at home with his new toy and food bowl, and the pet loves playing in the garden.",5,none,Positive
+27,"The restaurant served cold bread and a bad dish, and the coffee had a disappointing flavor with the meal.",5,none,Negative
+28,The cat litter smell in the small apartment kitchen is a frustrating problem for the pet owner and family.,5,none,Negative
+29,"We buy fruit, vegetable soup, bread, and coffee at the grocery store every Sunday to fill the pantry at home.",5,none,Neutral
+30,"The pet owner keeps the dog leash, food bowl, and cleaning supplies in the kitchen near the laundry room.",5,none,Neutral
+31,"A data model predicted the election vote with excellent accuracy, and the news media praised the analysis.",1,2,Positive
+32,Officials called the government database failure serious after a software bug exposed public vote data.,1,2,Negative
+33,The news agency uses a python algorithm to classify each article and headline in its media database.,1,2,Neutral
+34,"The political drama series earned a great review, and the actor playing the president gave a strong performance.",1,3,Positive
+35,"The television broadcast of the election debate was poor, with weak dialogue and a frustrating script for the candidate.",1,3,Negative
+36,"A journalist wrote a novel about an election campaign, and the story will become a television series.",1,3,Neutral
+37,"The government health reform was successful, and every public clinic now offers free exercise and therapy programs.",1,4,Positive
+38,The report warns that budget cuts to public health policy are harmful to mental health treatment and therapy.,1,4,Negative
+39,"Congress will debate a new policy on nutrition, exercise, and physical activity in public schools.",1,4,Neutral
+40,The mayor opened a helpful public food program that gives each family fresh fruit and a vegetable meal.,1,5,Positive
+41,"Inflation made grocery food prices worse, and the economy report says each family struggles to afford breakfast and dinner.",1,5,Negative
+42,The city government issued an update to the law on pet owner rules for a dog or cat in an apartment.,1,5,Neutral
+43,"The streaming software uses a useful algorithm to recommend new music, an album, or a series from user data.",2,3,Positive
+44,"The AI model produced bad song lyrics and a weak melody, and the artist called the software output disappointing.",2,3,Negative
+45,Researchers trained a classification model to predict the genre of each song from music data and audio features.,2,3,Neutral
+46,"The fitness app uses machine learning to track sleep, workout, and running data, and users say the model is helpful.",2,4,Positive
+47,"A software bug in the health tracker gave poor heart data, causing stressful and concerning alerts during exercise.",2,4,Negative
+48,"The program stores running, cycling, and walking activity data in a cloud database for each workout.",2,4,Neutral
+49,"A new data system helps each restaurant recommend a better meal to customers, and users report positive feedback on the food.",2,5,Positive
+50,The smart kitchen software had a frustrating bug that turned off the oven while the family was cooking dinner.,2,5,Negative
+51,The recipe app runs a database query to match the food in your pantry with each dish and meal.,2,5,Neutral
+52,Listening to calm music and a favorite song during yoga is enjoyable and helps breathing and recovery after a workout.,3,4,Positive
+53,The actress described a stressful filming schedule for the series that caused a serious injury and poor sleep.,3,4,Negative
+54,The new episode of the television series shows a doctor explaining how daily exercise and sleep affect health.,3,4,Neutral
+55,"The cooking show has a happy host, a great recipe in every episode, and a soundtrack the audience loves.",3,5,Positive
+56,"The movie about a family dog had a bad plot, a weak main character, and disappointing scenes in the kitchen.",3,5,Negative
+57,The author's new novel tells the story of a pet cat living in a small apartment with an old singer.,3,5,Neutral
+58,Cooking a healthy meal at home with fresh vegetable soup is a great habit that gives our family more energy.,4,5,Positive
+59,"Some cats and dogs show stress after routine changes at home, and each owner notices weak behavior in the pet.",4,5,Negative
+60,"The doctor suggested a diet with more fruit, soup, and bread for a balanced breakfast and lunch at home.",4,5,Neutral
